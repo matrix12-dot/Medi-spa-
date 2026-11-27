@@ -1,0 +1,6 @@
+{
+  "name": "سريع ميديا بوت — بوت تيليجرام لتنزيل الوسائط",
+  "description": "بوت تيليجرام فائق السرعة ولوحة تحكم متكاملة لتنزيل الفيديوهات والصوتيات بأعلى جودة من منصات التواصل الاجتماعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
